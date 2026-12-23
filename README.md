@@ -53,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0142-linked-list-cycle-ii](https://github.com/Suhaniar/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/Suhaniar/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/Suhaniar/leetcode/tree/main/0169-majority-element/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Suhaniar/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/Suhaniar/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0148-sort-list](https://github.com/Suhaniar/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/Suhaniar/leetcode/tree/main/0169-majority-element/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Suhaniar/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -111,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/Suhaniar/leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0079-word-search](https://github.com/Suhaniar/leetcode/tree/main/0079-word-search/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Suhaniar/leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Suhaniar/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -135,6 +138,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Suhaniar/leetcode/tree/main/0169-majority-element/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Suhaniar/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -179,4 +183,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Suhaniar/leetcode/tree/main/0207-course-schedule/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Suhaniar/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
