@@ -54,6 +54,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/Suhaniar/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/Suhaniar/leetcode/tree/main/0169-majority-element/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Suhaniar/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Suhaniar/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -69,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/Suhaniar/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0518-coin-change-ii](https://github.com/Suhaniar/leetcode/tree/main/0518-coin-change-ii/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Suhaniar/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Suhaniar/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -95,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0148-sort-list](https://github.com/Suhaniar/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/Suhaniar/leetcode/tree/main/0169-majority-element/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Suhaniar/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Suhaniar/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -143,6 +146,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Suhaniar/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Suhaniar/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
